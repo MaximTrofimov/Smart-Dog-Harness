@@ -57,6 +57,16 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define NTC_Pin GPIO_PIN_0
+#define NTC_GPIO_Port GPIOA
+#define POWER_Pin GPIO_PIN_0
+#define POWER_GPIO_Port GPIOB
+#define INT_Pin GPIO_PIN_7
+#define INT_GPIO_Port GPIOC
+#define REST_Pin GPIO_PIN_12
+#define REST_GPIO_Port GPIOC
+#define NSS_Pin GPIO_PIN_2
+#define NSS_GPIO_Port GPIOD
 
 /* USER CODE BEGIN Private defines */
 
